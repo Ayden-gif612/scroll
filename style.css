@@ -1,0 +1,34 @@
+ body {
+    height: 300vh; 
+    margin: 0;
+    background: skyblue;
+    transition: background 0.6s;
+  }
+
+  .sky {
+    position: fixed;
+    top: 50px;
+    left: 0;
+    width: 100%;
+    height: 150px;
+    overflow: hidden;
+  }
+
+  .sun, .moon {
+    position: absolute;
+    top: 0;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    transition: transform 0.3s, opacity 0.3s;
+  }
+
+  .sun {
+    background: yellow;
+    box-shadow: 0 0 40px yellow;
+  }
+
+  .moon {
+    background: #ddd;
+    box-shadow: 0 0 20px white;
+  }
